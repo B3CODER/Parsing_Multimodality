@@ -1,0 +1,16 @@
+torch
+timm
+pymilvus[milvus_lite]
+transformers
+sentence-transformers
+scikit-learn
+Pillow
+numpy
+tika
+pymupdf
+pdf2image
+voyageai
+python-dotenv
+colpali-engine
+streamlit
+google-genai
